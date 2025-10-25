@@ -1,0 +1,16 @@
+{
+  "name": "my-ghost-theme",
+  "version": "0.1.0",
+  "description": "Custom Ghost theme",
+  "engines": { "ghost": ">=5.0.0" },
+  "config": { "posts_per_page": 5 },
+  "scripts": {
+    "check": "gscan .",
+    "format": "prettier --write .",
+    "zip": "mkdir -p dist && zip -r dist/my-ghost-theme.zip . -x \"node_modules/**\" -x \"dist/**\" -x \".git/**\" -x \".DS_Store\""
+  },
+  "devDependencies": {
+    "gscan": "^5.1.0",
+    "prettier": "^3.3.3"
+  }
+}
